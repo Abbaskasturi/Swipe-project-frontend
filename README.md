@@ -1,10 +1,10 @@
-#AI-Powered Interview Assistant
+**AI-Powered Interview Assistant**
 
 An intelligent, AI-driven platform designed to **simulate real-world technical interviews**.  
 This application helps candidates evaluate their knowledge with **resume-based, dynamically generated questions**, provides **instant feedback**, and calculates a **final score with a comprehensive summary**.
 
-🔗 **Live Demo:** [AI Interview Assistant](https://swipe-project-frontend-d4dk.vercel.app/)
-**AI-Powered Interview Assistant backend github repo**  
+🔗 **Live Demo:** [AI Interview Assistant](https://swipe-project-frontend-d4dk.vercel.app/) <br/>
+**AI-Powered Interview Assistant backend github repo**  https://github.com/Abbaskasturi/Swipe-project-backend
 
 ---
 
